@@ -1,0 +1,7 @@
+MSBuild sunucusu kullanılamıyor: zaman aşımı süresi içinde sunucuya bağlanılamadı; sunucu başlatılamamış olabilir. İşlem içi derlemeye geri dönülüyor.
+Max 93492078680, words 730406865, two arrays 11145 MiB; available 15690 MiB
+Sieve 00:07:47.7131999
+Reverse 00:07:47.7150835
+Index 7638: 184758885 -> 186108502, delta 1349617, 00:07:52.3728133
+Index 9639: 228599131 -> 230293945, delta 1694814, 00:07:57.8605823
+Total 2; up 2; nonincrease 0; elapsed 00:07:57.8625946
